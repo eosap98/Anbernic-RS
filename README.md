@@ -18,6 +18,6 @@ Paket pemasangan Anbernic ROM STORE untuk RG40XX H dengan muOS.
 
 Pada pemasangan baru, Store mengekstrak file bawaannya ke `ROMS/Ports/` di SD2 jika tersedia, atau SD1 jika memakai satu kartu. Jika Store sudah terpasang, paket yang lebih baru memperbaruinya saat pertama dibuka dari **Applications** dan membuat cadangan versi sebelumnya. Store memakai setelan dan sampul dari instalasi itu.
 
-Hubungkan konsol ke Wi-Fi untuk sinkronisasi katalog dan unduhan. Jika Store gagal dibuka setelah pemasangan, periksa `ROMS/Ports/Anbernicstore/log.txt` pada kartu tempat Store terpasang.
+Hubungkan konsol ke Wi-Fi untuk sinkronisasi katalog dan unduhan.
 
 Anbernic ROM STORE adalah fork oleh Eos Ageng, berdasarkan R36S ROM Store dan R36S PORT HUB karya Lag do Lira. Kode proyek berlisensi GNU GPL versi 3.
