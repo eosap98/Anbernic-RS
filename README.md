@@ -2,8 +2,7 @@
 
 [Read in English](README.en.md)
 
-Paket pemasangan Anbernic ROM STORE untuk RG40XX H dengan muOS. Store memakai runtime **LÖVE 11.5** dari **Applications → PortMaster**.
-
+Paket pemasangan Anbernic ROM STORE untuk RG40XX H dengan muOS.
 ## Cara memasang
 
 1. Ekstrak ZIP rilis di komputer.
