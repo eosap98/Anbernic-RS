@@ -1,9 +1,9 @@
 # Anbernic ROM STORE untuk muOS
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/841af1ba-af57-46c4-b21a-ca6f77ad8ffe" width="300" height="230" alt="Gambar 1" />
-  <img src="https://github.com/user-attachments/assets/c8461e02-051f-4ab8-928b-305479d58af8" width="300" height="230" alt="Gambar 2" />
-  <img src="https://github.com/user-attachments/assets/90a89f2d-eff5-44df-839c-c4ac9074b8ea" width="300" height="230" alt="Gambar 3" />
+  <img src="https://github.com/user-attachments/assets/841af1ba-af57-46c4-b21a-ca6f77ad8ffe" width="300" height="250" alt="Gambar 1" />
+  <img src="https://github.com/user-attachments/assets/c8461e02-051f-4ab8-928b-305479d58af8" width="300" height="250" alt="Gambar 2" />
+  <img src="https://github.com/user-attachments/assets/90a89f2d-eff5-44df-839c-c4ac9074b8ea" width="300" height="250" alt="Gambar 3" />
 </p>
 
 
