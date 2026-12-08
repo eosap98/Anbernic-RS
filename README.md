@@ -1,4 +1,4 @@
-<h1 align="center"># Anbernic ROM STORE untuk muOS</h1>
+<h1 align="center">Anbernic ROM STORE untuk muOS</h1>
 
 
 <p align="center">
