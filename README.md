@@ -21,6 +21,6 @@ Pada pemasangan baru, Store mengekstrak file bawaannya ke `ROMS/Ports/` di SD2 j
 Hubungkan konsol ke Wi-Fi untuk sinkronisasi katalog dan unduhan.
 
 Anbernic ROM STORE adalah Modifikasi oleh [Eos Ageng](https://instagram.com/eosnada1702), 
-berdasarkan R36S ROM Store dan R36S PORT HUB Karya [Lag do Lira](https://www.youtube.com/@lagdolira) 
+berdasarkan R36S ROM Store dan R36S PORT HUB Karya original [Lag do Lira](https://www.youtube.com/@lagdolira) 
 
 Kode proyek berlisensi GNU GPL versi 3.
