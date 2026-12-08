@@ -1,4 +1,5 @@
-# Anbernic ROM STORE untuk muOS
+<h1 align="center"># Anbernic ROM STORE untuk muOS</h1>
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/841af1ba-af57-46c4-b21a-ca6f77ad8ffe" width="300" height="250" alt="Gambar 1" />
